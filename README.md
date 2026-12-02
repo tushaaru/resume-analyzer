@@ -198,12 +198,3 @@ The app does not save resumes or analysis results. The resume text is sent to th
 - Support for DOCX resumes and OCR for scanned PDFs
 - Evaluation against human reviewer scores on a set of test resumes
 
-## Author
-
-**[Your Name]**, [Your College], [Your Branch] (final year project)
-
-[GitHub](https://github.com/<your-username>) | [LinkedIn](https://linkedin.com/in/<your-profile>)
-
-## License
-
-Add a license of your choice (for example MIT) or remove this section.
